@@ -14,4 +14,4 @@ Este projeto foi desenvolvido como exercício pessoal baseado em um tutorial, ad
 
 ---
 
-Feito por Igor
+Igor
